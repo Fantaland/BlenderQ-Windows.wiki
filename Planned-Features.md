@@ -1,4 +1,4 @@
-There are some cool things in BrenderQue's future.  Here is a list:
+There are some cool things in Blender Q's future.  Here is a list:
 
 * Executable versions for Windows and Linux
 * Progress bar on current render
